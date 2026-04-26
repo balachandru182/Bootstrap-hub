@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Projects Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: white;
+    }
+
+    .navbar {
+      background: rgba(0,0,0,0.95);
+      border-bottom: 1px solid rgba(255,0,0,0.2);
+    }
+
+    .navbar-brand {
+      font-size: 28px;
+      font-weight: bold;
+      color: #fff !important;
+    }
+
+    .navbar-brand span {
+      color: #ff1a1a;
+    }
+
+    .nav-link {
+      color: #ddd !important;
+      font-weight: 500;
+      margin-left: 15px;
+    }
+
+    .nav-link:hover {
+      color: #ff1a1a !important;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(to right, #050505, #120000);
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: #ff1a1a;
+    }
+
+    .hero p {
+      color: #cfcfcf;
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .btn-red {
+      background: #ff1a1a;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .btn-red:hover {
+      background: #d90000;
+      color: white;
+    }
+
+    .btn-outline-red {
+      border: 1px solid #ff1a1a;
+      color: #ff1a1a;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    .btn-outline-red:hover {
+      background: #ff1a1a;
+      color: white;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    .section-title p {
+      color: #bbb;
+    }
+
+    .project-card {
+      background: #0d0d0d;
+      border: 1px solid rgba(255,0,0,0.15);
+      border-radius: 18px;
+      padding: 30px;
+      transition: 0.3s;
+      height: 100%;
+      box-shadow: 0 0 20px rgba(255,0,0,0.05);
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      border-color: #ff1a1a;
+      box-shadow: 0 0 25px rgba(255,0,0,0.15);
+    }
+
+    .icon-box {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: #ff1a1a;
+      margin-bottom: 20px;
+    }
+
+    .project-card h4 {
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #bdbdbd;
+      font-size: 15px;
+    }
+
+    footer {
+      background: #090909;
+      border-top: 1px solid rgba(255,0,0,0.15);
+      padding: 50px 0 20px;
+      margin-top: 80px;
+    }
+
+    .footer-title {
+      color: #ff1a1a;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .social-icons i {
+      font-size: 20px;
+      margin-right: 15px;
+      color: #ff1a1a;
+      cursor: pointer;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 30px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">My <span>Projects</span></a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1>Hi, I'm a <br><span>Web Developer</span></h1>
+          <p>I build modern, responsive websites with clean UI, better UX and powerful design using Bootstrap and React.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#projects" class="btn btn-red">View Projects</a>
+            <a href="#contact" class="btn btn-outline-red">Contact Me</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center mt-5 mt-lg-0">
+          <img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png" class="img-fluid" width="400" alt="developer">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="projects">
+    <div class="container">
+      <div class="section-title">
+        <h2>My Projects</h2>
+        <p>4 Projects connected in one beautiful portfolio page</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="project-card">
+            <div class="icon-box"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h4>E-Commerce Web</h4>
+            <p>Product cards, Add to Cart, Checkout page, responsive UI and footer design.</p>
+            <a href="E commes web/index.html" class="btn btn-outline-red mt-3">Open Project</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="project-card">
+            <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+            <h4>Landing Page</h4>
+            <p>Responsive navbar, hero section, services section and attractive CTA buttons.</p>
+            <a href="landing page/index.html" class="btn btn-outline-red mt-3">Open Project</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="project-card">
+            <div class="icon-box"><i class="fa-solid fa-user"></i></div>
+            <h4>Profile Card</h4>
+            <p>Bootstrap profile cards with image, details and hover animation effects.</p>
+            <a href="profile card/index.html" class="btn btn-outline-red mt-3">Open Project</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="project-card">
+            <div class="icon-box"><i class="fa-solid fa-user-graduate"></i></div>
+            <h4>Student Form</h4>
+            <p>Student registration form with validation, clean structure and responsive design.</p>
+            <a href="student foem/index.html" class="btn btn-outline-red mt-3">Open Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h4 class="footer-title">My Projects</h4>
+          <p>Building modern websites with strong UI/UX and creative responsive layouts.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4 class="footer-title">Quick Links</h4>
+          <p>Home<br>Projects<br>About<br>Contact</p>
+        </div>
+
+        <div class="col-md-4">
+          <h4 class="footer-title">Connect With Me</h4>
+          <div class="social-icons">
+            <i class="fab fa-github"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fas fa-envelope"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 My Projects | All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
